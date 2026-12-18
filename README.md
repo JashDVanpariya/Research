@@ -1,4 +1,5 @@
-# Expense Tracker
+# Automated CI/CD Pipeline 
+
 
 A Django expense management application for creating, viewing, editing, and deleting expense records. The project includes a custom Python package for calculating the total expense amount and provides Docker, Jenkins, Kubernetes, and AWS Elastic Beanstalk deployment configuration.
 
